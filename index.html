@@ -68,7 +68,8 @@ footer{margin:44px 0 34px;padding-top:18px;border-top:1px solid var(--line);disp
 footer a{font-weight:700}
 [data-lang]{display:none}
 html[lang=ar] [data-lang=ar],html[lang=en] [data-lang=en]{display:revert}
-html[lang=ar] .who>span>span,html[lang=en] .who>span>span{display:block}
+html[lang=ar] .who>span>span[data-lang=ar],html[lang=en] .who>span>span[data-lang=en]{display:block}
+html[lang=ar] [data-lang=en],html[lang=en] [data-lang=ar]{display:none!important}
 </style>
 </head>
 <body>
